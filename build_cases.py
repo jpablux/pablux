@@ -51,7 +51,7 @@ def pagina(i, caso, casos):
 <meta property="og:site_name" content="Pablux"/>
 <meta property="og:title" content="{e(caso['title'])} · Pablo Estrada"/>
 <meta property="og:description" content="{e(caso['summary'])}"/>
-<meta property="og:image" content="../assets/social/og.jpg"/>
+<meta property="og:image" content="https://pablux.vercel.app/assets/social/og.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="theme-color" content="#030712"/>
 <link rel="icon" type="image/png" href="../assets/favicon.png"/>
