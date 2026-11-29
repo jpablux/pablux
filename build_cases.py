@@ -59,7 +59,7 @@ def pagina(i, caso, casos):
 <script>try{{var t=localStorage.getItem("pablux-theme");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@500;600;700&amp;display=swap"/>
 <link rel="stylesheet" href="../estilo.css"/>
 </head>
 <body>
@@ -88,7 +88,6 @@ def pagina(i, caso, casos):
   <img src="../assets/img/missoes.webp" alt="" class="arte arte--fundo"/>
   <nav class="migalha" aria-label="Breadcrumb"><a href="../index.html#work">← All work</a></nav>
   <header class="painel caso-cabeca revelar">
-    <span class="rotulo"><b>{num}</b> Mission · Case study</span>
     <h1>{e(caso['title'])}</h1>
     <p>{e(caso['summary'])}</p>
     <ul class="chips chips--mini">{tags}</ul>

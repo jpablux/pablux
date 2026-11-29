@@ -415,17 +415,6 @@
     else requestAnimationFrame(loop);
   }
 
-  /*  ── Pointer light on panels (desktop) ────────────────────────────────  */
-  if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
-    document.addEventListener("pointermove", (ev) => {
-      const p = ev.target.closest && ev.target.closest(".painel");
-      if (!p) return;
-      const r = p.getBoundingClientRect();
-      p.style.setProperty("--mx", `${ev.clientX - r.left}px`);
-      p.style.setProperty("--my", `${ev.clientY - r.top}px`);
-    }, { passive: true });
-  }
-
   /*  ── Universe of expertise: planets on slow orbits, linked to the cards  */
   const universo = document.querySelector(".universo");
   if (universo) {
@@ -570,5 +559,120 @@
         botao.disabled = false;
       }
     });
+  }
+
+  /*  ── UI v2 · headline reveal: split titles into words that rise out of a mask  */
+  const fino = matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const dividir = (el) => {
+    let w = 0;
+    const andar = (no) => {
+      [...no.childNodes].forEach((filho) => {
+        if (filho.nodeType === 3) {
+          const partes = filho.textContent.split(/(\s+)/);
+          const frag = document.createDocumentFragment();
+          partes.forEach((p) => {
+            if (!p) return;
+            if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+            const pal = document.createElement("span"); pal.className = "pal";
+            const dentro = document.createElement("span"); dentro.textContent = p; dentro.style.setProperty("--w", w++);
+            pal.appendChild(dentro); frag.appendChild(pal);
+          });
+          filho.replaceWith(frag);
+        } else if (filho.nodeType === 1 && !filho.classList.contains("sr-only")) andar(filho);
+      });
+    };
+    andar(el);
+  };
+  const titulos = [...document.querySelectorAll("[data-letreiro], main h2, .caso-cabeca h1")];
+  titulos.forEach((el) => { el.setAttribute("data-letreiro", ""); dividir(el); });
+  const ioTitulo = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("ligado"); ioTitulo.unobserve(e.target); }
+  }), { threshold: 0.3 });
+  titulos.filter((el) => !el.closest(".momento")).forEach((el) => (reduzir ? el.classList.add("ligado") : ioTitulo.observe(el)));
+
+  /*  ── Decode: readouts resolve from random glyphs, left to right  */
+  const GLIFOS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789/<>_#";
+  const decodificar = (el) => {
+    const final = el.dataset.final || (el.dataset.final = el.textContent);
+    if (reduzir) return;
+    const dur = 650 + final.length * 18, t0 = performance.now();
+    el.classList.add("decodificando");
+    const passo = (t) => {
+      const k = Math.min(1, (t - t0) / dur), n = Math.floor(k * final.length);
+      el.textContent = final.slice(0, n) + [...final.slice(n)].map((c) => (c === " " || c === "·" ? c : GLIFOS[(Math.random() * GLIFOS.length) | 0])).join("");
+      if (k < 1) requestAnimationFrame(passo); else { el.textContent = final; el.classList.remove("decodificando"); }
+    };
+    requestAnimationFrame(passo);
+  };
+  const leituras = [...document.querySelectorAll("[data-decodificar], .cine-hud > span:not(.cine-hud-barra), .missao-id b")];
+  const ioLeitura = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { setTimeout(() => decodificar(e.target), 250); ioLeitura.unobserve(e.target); }
+  }), { threshold: 0.5 });
+  leituras.forEach((el) => ioLeitura.observe(el));
+
+  /*  ── Pointer light for every surface + slightly magnetic buttons  */
+  if (fino) {
+    const SUPERFICIES = ".painel, .b-card, .botao, .heroi-cartao > *";
+    document.addEventListener("pointermove", (ev) => {
+      const s = ev.target.closest && ev.target.closest(SUPERFICIES);
+      if (!s) return;
+      const r = s.getBoundingClientRect();
+      s.style.setProperty("--mx", `${ev.clientX - r.left}px`);
+      s.style.setProperty("--my", `${ev.clientY - r.top}px`);
+      if (!reduzir && s.classList.contains("botao")) {
+        s.style.setProperty("--bx", `${((ev.clientX - r.left) / r.width - 0.5) * 8}px`);
+        s.style.setProperty("--by", `${((ev.clientY - r.top) / r.height - 0.5) * 6}px`);
+      }
+    }, { passive: true });
+    document.addEventListener("pointerout", (ev) => {
+      const b = ev.target.closest && ev.target.closest(".botao");
+      if (b && !b.contains(ev.relatedTarget)) { b.style.setProperty("--bx", "0px"); b.style.setProperty("--by", "0px"); }
+    });
+  }
+
+  /*  ── Custom cursor: a cyan reticle that locks onto interactive elements  */
+  if (fino) {
+    const cur = document.createElement("div");
+    cur.className = "cursor"; cur.setAttribute("aria-hidden", "true");
+    cur.innerHTML = '<span class="cursor-anel"><i></i><b></b><b></b><b></b><b></b><em></em></span><span class="cursor-ponto"></span>';
+    document.body.appendChild(cur);
+    document.documentElement.classList.add("cursor-ativo");
+    const anel = cur.querySelector(".cursor-anel"), ponto = cur.querySelector(".cursor-ponto"), rotulo = cur.querySelector("em");
+    let x = innerWidth / 2, y = innerHeight / 2, ax = x, ay = y, rodando = false;
+    const ALVOS = "a, button, select, label[for], [data-cursor], .eco-no, .ferr, summary";
+    const TEXTO = "input:not([type=checkbox]):not([type=radio]), textarea, [contenteditable]";
+    const mover = () => {
+      ax += (x - ax) * (reduzir ? 1 : 0.2); ay += (y - ay) * (reduzir ? 1 : 0.2);
+      anel.style.transform = `translate3d(${ax}px, ${ay}px, 0)`;
+      if (Math.abs(x - ax) > 0.1 || Math.abs(y - ay) > 0.1) requestAnimationFrame(mover); else rodando = false;
+    };
+    document.addEventListener("pointermove", (ev) => {
+      if (ev.pointerType !== "mouse") return;
+      x = ev.clientX; y = ev.clientY;
+      ponto.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+      cur.classList.add("visivel");
+      if (!rodando) { rodando = true; requestAnimationFrame(mover); }
+      const alvo = ev.target.closest && ev.target.closest(ALVOS);
+      cur.classList.toggle("alvo", Boolean(alvo));
+      cur.classList.toggle("texto", Boolean(ev.target.closest && ev.target.closest(TEXTO)));
+      const r = alvo && alvo.closest("[data-cursor]");
+      cur.classList.toggle("rotulado", Boolean(r));
+      if (r) rotulo.textContent = r.dataset.cursor;
+    }, { passive: true });
+    document.addEventListener("pointerdown", () => cur.classList.add("apertado"));
+    document.addEventListener("pointerup", () => cur.classList.remove("apertado"));
+    document.documentElement.addEventListener("mouseleave", () => cur.classList.remove("visivel"));
+    document.documentElement.addEventListener("mouseenter", () => cur.classList.add("visivel"));
+  }
+
+  /*  ── Navigation: mark the section on screen  */
+  const linksMenu = [...document.querySelectorAll('.menu a[href^="#"]')].filter((a) => a.getAttribute("href").length > 1);
+  const alvosMenu = linksMenu.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  if (alvosMenu.length) {
+    const ioMenu = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      linksMenu.forEach((a) => a.classList.toggle("atual", a.getAttribute("href") === `#${e.target.id}`));
+    }), { rootMargin: "-45% 0px -50% 0px" });
+    alvosMenu.forEach((s) => ioMenu.observe(s));
   }
 })();

@@ -18,7 +18,7 @@
 <script>try{var t=localStorage.getItem("pablux-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@500;600;700&amp;display=swap"/>
 <link rel="preload" as="image" href="assets/hero/background/plate.webp"/>
 <link rel="preload" as="image" href="assets/hero/character/explorer.webp"/>
 <link rel="stylesheet" href="estilo.css"/>
@@ -91,32 +91,38 @@
       <span>14.6349° N · 90.5069° W</span>
     </div>
 
-    <div class="momento" data-de="0" data-ate="0.32">
-      <div class="painel painel--vidro">
-        <span class="rotulo">Pablo Estrada · Product Analyst / Digital Analyst</span>
-        <p class="lema">Where design meets data.</p>
-        <h1 class="titulo-abertura">Better digital experiences start with better insights.</h1>
+    <div class="momento momento--abertura" data-de="0" data-ate="0.32">
+      <div class="abertura-texto">
+        <h1 class="titulo-abertura" data-letreiro>Better digital experiences start with better insights</h1>
         <div class="acoes">
-          <a class="botao" href="#work" data-track="cta_click" data-label="explore_work_hero">Explore my work</a>
-          <a class="botao botao--linha" href="#contact" data-track="cta_click" data-label="get_in_touch_hero">Get in touch</a>
+          <a class="botao" href="#contact" data-track="cta_click" data-label="get_in_touch_hero">Get in Touch</a>
+          <a class="botao botao--linha" href="#work" data-track="cta_click" data-label="explore_work_hero">My work</a>
         </div>
+      </div>
+      <div class="heroi-cartao">
+        <div class="cartao-nome">
+          <p class="cartao-titulo">Pablo Estrada</p>
+          <p class="cartao-funcao"><span class="sr-only">Product Analyst and Digital Analyst</span><span aria-hidden="true" data-decodificar>Product Analyst · Digital Analyst</span></p>
+        </div>
+        <span class="cartao-tile" aria-hidden="true" data-decodificar>UX</span>
+        <span class="cartao-tile" aria-hidden="true" data-decodificar>Data</span>
+        <span class="sr-only">Focus: UX and data.</span>
       </div>
     </div>
 
     <div class="momento" data-de="0.38" data-ate="0.68">
-      <div class="painel painel--vidro">
-        <span class="rotulo">Exploring complex digital ecosystems</span>
-        <p class="destaque">Turning user behavior into better digital experiences.</p>
+      <div class="livre">
+        <p class="destaque" data-letreiro>Turning user behavior into better digital experiences.</p>
         <p class="apoio">Product design, analytics, and technology, combined to understand what people do, solve the right problems, and improve digital performance.</p>
       </div>
     </div>
 
     <div class="momento momento--centro" data-de="0.76" data-ate="1">
-      <div class="painel painel--vidro">
-        <p class="destaque">From the first question in the data to the shipped interface, and back to the numbers.</p>
+      <div class="livre">
+        <p class="destaque" data-letreiro>From the first question in the data to the shipped interface, and back to the numbers.</p>
         <div class="acoes acoes--centro">
-          <a class="botao" href="#work" data-track="cta_click" data-label="explore_work">Explore my work</a>
-          <a class="botao botao--linha" href="#contact" data-track="cta_click" data-label="get_in_touch">Get in touch</a>
+          <a class="botao" href="#contact" data-track="cta_click" data-label="get_in_touch">Get in Touch</a>
+          <a class="botao botao--linha" href="#work" data-track="cta_click" data-label="explore_work">My work</a>
         </div>
       </div>
     </div>
@@ -130,16 +136,13 @@
   <div class="brief">
 
     <article class="b-card b-intro revelar" style="--i:0">
-      <span class="rotulo"><b>01</b> Hello, Earth.</span>
       <h2 id="t-overview">Curiosity drives discovery. <span>Data drives decisions.</span></h2>
       <p>I explore the intersection of design, analytics and technology to create better digital experiences.</p>
       <a class="b-link" href="#about">More about me <span aria-hidden="true">→</span></a>
-      <span class="b-coord" aria-hidden="true">PE · 01 / 08</span>
     </article>
 
     <figure class="b-card b-imagem b-explorador revelar" style="--i:1" data-parallax>
       <img src="assets/mission-brief/explorer-laptop.webp" alt="Pablo as the Pablux Digital Explorer, sitting on a piece of lunar rock and working on a laptop surrounded by holographic charts" loading="lazy" width="1600" height="1200"/>
-      <figcaption class="b-etiqueta" aria-hidden="true">The digital explorer</figcaption>
     </figure>
 
     <article class="b-card b-experiencia revelar" style="--i:2">
@@ -216,13 +219,11 @@
 <section class="secao secao--larga" id="expertise" aria-labelledby="t-expertise">
 <div class="exp-topo">
   <div class="painel painel--cabecalho revelar">
-    <span class="rotulo"><b>02</b> The universe of expertise</span>
     <h2 id="t-expertise">Six capabilities, one ecosystem.</h2>
     <p>Each discipline orbits the same goal: understanding people well enough to build things that work for them and for the business.</p>
   </div>
   <figure class="b-card b-imagem exp-figura revelar" style="--i:1">
     <img src="assets/expertise/explorer-network.webp" alt="Pablo as the Pablux Digital Explorer reaching out to a glowing node in a holographic network" loading="lazy" width="1920" height="1072"/>
-    <figcaption class="b-etiqueta" aria-hidden="true">Exploring the ecosystem</figcaption>
   </figure>
   </div>
 
@@ -280,7 +281,6 @@
 <section class="secao secao--larga" id="work" aria-labelledby="t-work">
   <img src="assets/img/missoes.webp" alt="" class="arte arte--fundo" loading="lazy"/>
   <div class="painel painel--cabecalho revelar">
-    <span class="rotulo"><b>03</b> Selected missions</span>
     <h2 id="t-work">Case studies</h2>
     <p>Each project is written up as a case: the problem, what the data said, what I designed or built, and what happened next.</p>
   </div>
@@ -291,8 +291,8 @@
         <div class="laptop"><div class="tela"><span class="tela-vazia">Screenshot coming soon</span></div><div class="laptop-base"></div></div>
         <div class="celular"><div class="tela"><span class="tela-vazia">Mobile view</span></div></div>
       </div>
-      <a class="painel missao-texto" href="work/ecommerce-ux-analytics.html" data-track="case_study_open" data-label="ecommerce-ux-analytics">
-        <span class="missao-id">Mission 01 <span>· E-commerce analytics</span></span>
+      <a class="painel missao-texto" data-cursor="Read" href="work/ecommerce-ux-analytics.html" data-track="case_study_open" data-label="ecommerce-ux-analytics">
+        <span class="missao-id"><b>01</b>E-commerce analytics</span>
         <h3>E-commerce UX &amp; Performance Analytics</h3>
         <p>Customer journeys, conversion funnels, search behavior, and device-specific performance, read together to find where to optimize.</p>
         <ul class="chips chips--mini"><li>GA4</li><li>Clarity</li><li>Funnels</li><li>Heatmaps</li></ul>
@@ -304,8 +304,8 @@
         <div class="laptop"><div class="tela"><span class="tela-vazia">Screenshot coming soon</span></div><div class="laptop-base"></div></div>
         <div class="celular"><div class="tela"><span class="tela-vazia">Mobile view</span></div></div>
       </div>
-      <a class="painel missao-texto" href="work/multibrand-ecosystem.html" data-track="case_study_open" data-label="multibrand-ecosystem">
-        <span class="missao-id">Mission 02 <span>· Multibrand systems</span></span>
+      <a class="painel missao-texto" data-cursor="Read" href="work/multibrand-ecosystem.html" data-track="case_study_open" data-label="multibrand-ecosystem">
+        <span class="missao-id"><b>02</b>Multibrand systems</span>
         <h3>Multibrand Digital Ecosystem</h3>
         <p>Consistent, scalable digital experiences across several brands, product categories, and audiences.</p>
         <ul class="chips chips--mini"><li>Design systems</li><li>Multibrand</li><li>UX/UI</li></ul>
@@ -317,8 +317,8 @@
         <div class="laptop"><div class="tela"><span class="tela-vazia">Screenshot coming soon</span></div><div class="laptop-base"></div></div>
         <div class="celular"><div class="tela"><span class="tela-vazia">Mobile view</span></div></div>
       </div>
-      <a class="painel missao-texto" href="work/pdp-optimization.html" data-track="case_study_open" data-label="pdp-optimization">
-        <span class="missao-id">Mission 03 <span>· Conversion</span></span>
+      <a class="painel missao-texto" data-cursor="Read" href="work/pdp-optimization.html" data-track="case_study_open" data-label="pdp-optimization">
+        <span class="missao-id"><b>03</b>Conversion</span>
         <h3>Product Detail Page Optimization</h3>
         <p>Product pages redesigned around usability, information hierarchy, and the mobile experience.</p>
         <ul class="chips chips--mini"><li>UX/UI</li><li>CRO</li><li>Mobile</li></ul>
@@ -330,8 +330,8 @@
         <div class="laptop"><div class="tela"><span class="tela-vazia">Screenshot coming soon</span></div><div class="laptop-base"></div></div>
         <div class="celular"><div class="tela"><span class="tela-vazia">Mobile view</span></div></div>
       </div>
-      <a class="painel missao-texto" href="work/segmentation-automation.html" data-track="case_study_open" data-label="segmentation-automation">
-        <span class="missao-id">Mission 04 <span>· Lifecycle</span></span>
+      <a class="painel missao-texto" data-cursor="Read" href="work/segmentation-automation.html" data-track="case_study_open" data-label="segmentation-automation">
+        <span class="missao-id"><b>04</b>Lifecycle</span>
         <h3>Customer Segmentation &amp; Marketing Automation</h3>
         <p>Preference-based segments and automated, personalized communication for each customer path.</p>
         <ul class="chips chips--mini"><li>Segmentation</li><li>Automation</li><li>Personalization</li></ul>
@@ -343,8 +343,8 @@
         <div class="laptop"><div class="tela"><span class="tela-vazia">Screenshot coming soon</span></div><div class="laptop-base"></div></div>
         <div class="celular"><div class="tela"><span class="tela-vazia">Mobile view</span></div></div>
       </div>
-      <a class="painel missao-texto" href="work/design-resource-hub.html" data-track="case_study_open" data-label="design-resource-hub">
-        <span class="missao-id">Mission 05 <span>· DesignOps</span></span>
+      <a class="painel missao-texto" data-cursor="Read" href="work/design-resource-hub.html" data-track="case_study_open" data-label="design-resource-hub">
+        <span class="missao-id"><b>05</b>DesignOps</span>
         <h3>Design Operations &amp; Resource Hub</h3>
         <p>A central design resource platform with automated integrations, brand filtering, and structured access to assets.</p>
         <ul class="chips chips--mini"><li>DesignOps</li><li>Integrations</li><li>Web development</li></ul>
@@ -358,7 +358,6 @@
 <section class="secao secao--larga" id="mission-control" aria-labelledby="t-control">
   <img src="assets/mission-control/explorer-analyst.webp" alt="" class="arte arte--fundo arte--topo" loading="lazy"/>
   <div class="painel painel--cabecalho revelar">
-    <span class="rotulo"><b>04</b> Mission control</span>
     <h2 id="t-control">What I watch, and what I do with it.</h2>
     <p>Funnels, journeys, events, devices, and segments: the signals I read to decide what to design or fix next.</p>
     <p class="aviso-ilustrativo"><span aria-hidden="true">◇</span> The charts in this section are illustrative and do not show client results.</p>
@@ -420,7 +419,6 @@
   </div>
 
   <div class="painel painel--cabecalho revelar">
-    <span class="rotulo">Toolkit</span>
     <h3>Grouped by what they're for.</h3>
   </div>
   <div class="ferramentas">
@@ -436,7 +434,6 @@
 <section class="secao" id="process" aria-labelledby="t-process">
   <div class="secao-grade secao-grade--processo">
     <div class="painel revelar">
-      <span class="rotulo"><b>05</b> The exploration process</span>
       <h2 id="t-process">A loop, not a line.</h2>
       <p>The order below is the usual one. In practice steps repeat or overlap, depending on what the data shows.</p>
       <ol class="passos">
@@ -473,7 +470,6 @@
       <img alt="Pablo Estrada" loading="lazy" width="800" height="1000"/>
     </figure>
     <div class="painel revelar">
-      <span class="rotulo"><b>06</b> Beyond the data</span>
       <h2 id="t-about">I work at the intersection of design, data, and technology.</h2>
       <p>My background in UX/UI design, web development, e-commerce, and digital analytics lets me approach digital products from both a user-centered and a business-oriented perspective.</p>
       <p>I believe great digital experiences are not only visually compelling but also measurable, functional, scalable, and aligned with meaningful business objectives.</p>
@@ -481,7 +477,7 @@
       <blockquote class="filosofia">Design is not just about how something looks. It's about how it works, how people interact with it, and how effectively it solves a problem.</blockquote>
     </div>
     <div class="painel diferenciais revelar">
-      <span class="rotulo">What I bring</span>
+      <h3 class="sub-titulo">What I bring</h3>
       <ul class="lista-check">
         <li>Design decisions supported by data.</li>
         <li>Understanding of the complete digital customer journey.</li>
@@ -497,7 +493,6 @@
 <!-- 07 · SIGNALS & DISCOVERIES: remove "hidden" once there are posts -->
 <section class="secao secao--larga secao--sinais" id="insights" aria-labelledby="t-insights" hidden>
   <div class="painel painel--cabecalho">
-    <span class="rotulo"><b>07</b> Signals &amp; discoveries</span>
     <h2 id="t-insights">Notes, research, and experiments.</h2>
   </div>
   <div class="casos">
@@ -510,7 +505,6 @@
   <img src="assets/contact/explorer-transmission.webp" alt="" class="arte arte--fundo" loading="lazy"/>
   <div class="contato">
     <div class="painel contato-info revelar">
-      <span class="rotulo"><b>08</b> Establish connection</span>
       <h2 id="t-contact">Let's build something meaningful.</h2>
       <p>I'm interested in connecting with teams that value thoughtful design, data-driven decisions, and continuous digital improvement.</p>
       <ul class="contato-links">
