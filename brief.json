@@ -1,0 +1,85 @@
+{
+  "nome": "Pablux",
+  "slug": "pablux",
+  "negocio": "Personal portfolio of Pablo Estrada, Product Analyst / Digital Analyst: UX/UI design, digital analytics, e-commerce CRO, product strategy, web development",
+  "publico": "International product teams, e-commerce businesses, tech companies and startups, recruiters and hiring managers, agencies. Based in Guatemala City, available remote/international.",
+  "identidade": {
+    "cores": {
+      "fundo": "#0F172A",
+      "texto": "#F8FAFC",
+      "acento": "#60A5FA",
+      "acento_2": "#3B82F6",
+      "azul_claro": "#93C5FD",
+      "texto_secundario": "#64748B",
+      "fundo_claro": "#F8FAFC",
+      "borda": "#E2E8F0"
+    },
+    "fontes": {
+      "titulo": "Plus Jakarta Sans",
+      "texto": "Inter",
+      "dados": "IBM Plex Mono"
+    },
+    "clima": [
+      "analytical",
+      "sophisticated",
+      "approachable"
+    ],
+    "tema": "oscuro (con alternancia claro/oscuro)"
+  },
+  "logo": "C:/Users/Jose/Desktop/Logo_Test.jpg",
+  "copy": {
+    "frase_abertura": "Better digital experiences start with better insights.",
+    "tagline": "Where design meets data.",
+    "tagline_2": "Turning user behavior into better digital experiences.",
+    "diferenciais": [
+      "Design decisions supported by data.",
+      "Understanding of the complete digital customer journey.",
+      "Ability to communicate with designers, developers, marketers, and business stakeholders.",
+      "Experience working across multiple brands and digital ecosystems.",
+      "Strong balance between creative and analytical thinking.",
+      "Ability to move from problem identification to design, implementation, and measurement."
+    ],
+    "textos_prontos": "See the full brief supplied by the user in the conversation (hero, about, core expertise, tools, philosophy, contact, footer, 5 case-study outlines).",
+    "experiencia_verificada": "~10 years freelance; 3+ years professional UX/UI design",
+    "depoimentos_reais": []
+  },
+  "referencias": [
+    "https://linear.app",
+    "https://stripe.com",
+    "https://vercel.com",
+    "https://www.framer.com",
+    "https://www.notion.com",
+    "https://www.figma.com"
+  ],
+  "whatsapp": {
+    "numero": "50256954246",
+    "mensagem": "Hi Pablo! I came across your portfolio and would love to connect with you about a potential opportunity.",
+    "secundario": true
+  },
+  "email_contato": "mail@jpabloestrada.com",
+  "linkedin": "",
+  "github": "",
+  "curriculo": "",
+  "foto_profissional": "",
+  "analytics": {
+    "ga4_id": "",
+    "clarity_id": ""
+  },
+  "secoes": [
+    "hero",
+    "professional overview",
+    "selected work (5 case studies, own URLs)",
+    "expertise (bento)",
+    "how I work",
+    "tools and technologies",
+    "about me",
+    "insights & experiments",
+    "contact",
+    "footer"
+  ],
+  "conceito": "Scattered signals of user behavior come together into one clear interface.",
+  "modelos": {
+    "video": "google/veo-3.1",
+    "imagem": "google/gemini-3-pro-image"
+  }
+}

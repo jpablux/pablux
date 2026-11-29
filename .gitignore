@@ -1,0 +1,25 @@
+# ── Source masters and personal reference photos (never published) ──
+# High-res renders, source videos and the photos used to build the character.
+# Keep a backup of this folder outside Git (e.g. OneDrive / Google Drive / external drive).
+fonte/
+
+# ── Secrets ──
+.env
+.env.*
+*.key
+openrouter.key
+
+# ── Dependencies / tooling ──
+node_modules/
+__pycache__/
+*.pyc
+.vercel/
+
+# ── Temporary and OS files ──
+*.log
+*.tmp
+*.bak
+check-*.jpg
+.DS_Store
+Thumbs.db
+desktop.ini

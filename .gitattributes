@@ -1,0 +1,8 @@
+# Store text with LF line endings (Vercel builds on Linux); never touch binary assets.
+* text=auto eol=lf
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mp4 binary
+*.pdf binary

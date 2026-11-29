@@ -1,0 +1,112 @@
+{
+  "_how_to_edit": "Fill each section's 'text' (plain paragraphs separated by blank lines). While 'text' is empty, the page shows the 'pending' note instead. Meta values left empty show 'To be added'. Then run: python build_cases.py",
+  "sections": [
+    ["overview", "Project overview"],
+    ["challenge", "Business challenge"],
+    ["role", "My role and responsibilities"],
+    ["research", "Research and discovery"],
+    ["insights", "Data and user insights"],
+    ["approach", "Design or strategic approach"],
+    ["implementation", "Implementation"],
+    ["results", "Results and measurable impact"],
+    ["learnings", "Key learnings"],
+    ["next", "Next steps"]
+  ],
+  "cases": [
+    {
+      "slug": "ecommerce-ux-analytics",
+      "title": "E-commerce UX & Performance Analytics",
+      "summary": "Analyzing customer journeys, conversion funnels, search behavior, and device-specific performance to identify optimization opportunities.",
+      "tags": ["GA4", "Microsoft Clarity", "Funnel analysis", "Heatmaps"],
+      "meta": { "Client / context": "", "Timeline": "", "My role": "", "Tools": "GA4, Microsoft Clarity, Shopify Analytics" },
+      "content": {
+        "overview": { "text": "Analyzing customer journeys, conversion funnels, search behavior, and device-specific performance to identify optimization opportunities.", "pending": "" },
+        "challenge": { "text": "", "pending": "What business problem started this work? E.g. where the funnel was losing people, or a question the team couldn't answer." },
+        "role": { "text": "", "pending": "Your role, the team you worked with, and what you were responsible for." },
+        "research": { "text": "", "pending": "What you looked at first: data sources, reports, session recordings, stakeholder interviews." },
+        "insights": { "text": "", "pending": "The 2–4 findings that mattered (device gaps, search behavior, drop-off points). Verified data only." },
+        "approach": { "text": "", "pending": "What you proposed and why, including how you prioritized opportunities." },
+        "implementation": { "text": "", "pending": "What was built or changed, and how tracking was set up to measure it." },
+        "results": { "text": "", "pending": "Measured outcomes, only if verified. If results aren't public, describe the impact qualitatively." },
+        "learnings": { "text": "", "pending": "What you'd keep or change next time." },
+        "next": { "text": "", "pending": "What comes next for this product or analysis." }
+      }
+    },
+    {
+      "slug": "multibrand-ecosystem",
+      "title": "Multibrand Digital Ecosystem",
+      "summary": "Creating consistent and scalable digital experiences across multiple brands, product categories, and audiences.",
+      "tags": ["Design systems", "Multibrand", "UX/UI"],
+      "meta": { "Client / context": "", "Timeline": "", "My role": "", "Tools": "Figma, design systems" },
+      "content": {
+        "overview": { "text": "Creating consistent and scalable digital experiences across multiple brands, product categories, and audiences.", "pending": "" },
+        "challenge": { "text": "", "pending": "Why the brands needed a shared system: inconsistency, duplicated work, slow launches?" },
+        "role": { "text": "", "pending": "Your role and responsibilities across the brands." },
+        "research": { "text": "", "pending": "How you audited the existing sites and components." },
+        "insights": { "text": "", "pending": "What the audit and data showed about the brands and their audiences." },
+        "approach": { "text": "", "pending": "How the system balances a shared core with brand-specific expression (tokens, components, themes)." },
+        "implementation": { "text": "", "pending": "How the system was rolled out and maintained." },
+        "results": { "text": "", "pending": "Verified outcomes only (e.g. launch speed, consistency, reuse)." },
+        "learnings": { "text": "", "pending": "What you learned about running a multibrand system." },
+        "next": { "text": "", "pending": "Planned evolution of the ecosystem." }
+      }
+    },
+    {
+      "slug": "pdp-optimization",
+      "title": "Product Detail Page Optimization",
+      "summary": "Redesigning e-commerce product pages with a focus on usability, information hierarchy, mobile experience, and conversion opportunities.",
+      "tags": ["UX/UI", "CRO", "Mobile"],
+      "meta": { "Client / context": "", "Timeline": "", "My role": "", "Tools": "Figma, GA4, Microsoft Clarity" },
+      "content": {
+        "overview": { "text": "Redesigning e-commerce product pages with a focus on usability, information hierarchy, mobile experience, and conversion opportunities.", "pending": "" },
+        "challenge": { "text": "", "pending": "What wasn't working on the product pages, and how you knew." },
+        "role": { "text": "", "pending": "Your role and who you worked with." },
+        "research": { "text": "", "pending": "Heatmaps, recordings, competitor review, user feedback you used." },
+        "insights": { "text": "", "pending": "Key findings about how shoppers used the page, especially on mobile." },
+        "approach": { "text": "", "pending": "The new information hierarchy and the reasoning behind it. Before/after visuals work well here." },
+        "implementation": { "text": "", "pending": "How the redesign was built and launched (A/B test, phased rollout…)." },
+        "results": { "text": "", "pending": "Verified results only." },
+        "learnings": { "text": "", "pending": "What surprised you." },
+        "next": { "text": "", "pending": "Follow-up tests or improvements." }
+      }
+    },
+    {
+      "slug": "segmentation-automation",
+      "title": "Customer Segmentation & Marketing Automation",
+      "summary": "Developing personalized customer journeys, preference-based segmentation, and automated communication strategies.",
+      "tags": ["Segmentation", "Email automation", "Personalization"],
+      "meta": { "Client / context": "", "Timeline": "", "My role": "", "Tools": "Klaviyo, Brevo" },
+      "content": {
+        "overview": { "text": "Developing personalized customer journeys, preference-based segmentation, and automated communication strategies.", "pending": "" },
+        "challenge": { "text": "", "pending": "Why one-size-fits-all communication wasn't enough." },
+        "role": { "text": "", "pending": "Your role and responsibilities." },
+        "research": { "text": "", "pending": "How you learned about customer preferences and behavior." },
+        "insights": { "text": "", "pending": "The segments you found and what defined them." },
+        "approach": { "text": "", "pending": "The flows and journeys you designed for each segment." },
+        "implementation": { "text": "", "pending": "How the automations were built and tested." },
+        "results": { "text": "", "pending": "Verified results only." },
+        "learnings": { "text": "", "pending": "What you learned." },
+        "next": { "text": "", "pending": "Next steps for the program." }
+      }
+    },
+    {
+      "slug": "design-resource-hub",
+      "title": "Design Operations & Resource Hub",
+      "summary": "Building a centralized design resource platform with automated integrations, brand filtering, and structured access to design assets.",
+      "tags": ["DesignOps", "Integrations", "Web development"],
+      "meta": { "Client / context": "", "Timeline": "", "My role": "", "Tools": "" },
+      "content": {
+        "overview": { "text": "Building a centralized design resource platform with automated integrations, brand filtering, and structured access to design assets.", "pending": "" },
+        "challenge": { "text": "", "pending": "How teams found design assets before, and what that cost them." },
+        "role": { "text": "", "pending": "Your role: design, build, or both." },
+        "research": { "text": "", "pending": "Who uses the hub and what they needed from it." },
+        "insights": { "text": "", "pending": "What you learned about how assets were requested and used." },
+        "approach": { "text": "", "pending": "The structure of the hub: brand filtering, categories, access." },
+        "implementation": { "text": "", "pending": "The integrations you automated and the stack you used." },
+        "results": { "text": "", "pending": "Verified outcomes only (adoption, time saved, fewer requests…)." },
+        "learnings": { "text": "", "pending": "What you learned." },
+        "next": { "text": "", "pending": "Planned improvements." }
+      }
+    }
+  ]
+}
